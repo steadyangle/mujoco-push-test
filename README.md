@@ -95,7 +95,7 @@ if __name__ == "__main__":
 
 ## How I work
 
-I set the goal and directed an AI coding agent, which wrote the code.
+I set the goal and directed an AI coding agent, which wrote the code. Email me at [steadyangle@gmail.com](mailto:steadyangle@gmail.com).
 
 ## Credits
 
