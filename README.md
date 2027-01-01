@@ -1,5 +1,7 @@
 # Push test for simulated robots
 
+[![Tests](https://github.com/steadyangle/mujoco-push-test/actions/workflows/test.yml/badge.svg)](https://github.com/steadyangle/mujoco-push-test/actions/workflows/test.yml)
+
 How hard can you push a robot before it falls? This pushes a simulated robot from eight sides, harder each time, and finds the strongest push it recovers from every time. It works with any [MuJoCo](https://mujoco.org) model and any controller.
 
 <picture><source type="image/avif" srcset="media/same-push.avif"><img src="media/same-push.webp" alt="Two simulated Unitree G1 robots take the same push from behind. The one that holds its joints still falls on its face. The one with a balance controller hops forward and stays standing."></picture>
